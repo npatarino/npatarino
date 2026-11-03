@@ -1,0 +1,170 @@
+<a href="https://chimi.pro">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Nico Patarino. Staff+ Mobile Engineer, speaker and host of the Chimichurri Code podcast. Stories that push careers forward." src="assets/banner-light.png" width="100%">
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://chimi.pro"><b>chimi.pro</b></a> ·
+  <a href="https://chimi.pro/sobre-mi">About</a> ·
+  <a href="https://chimi.pro/charlas">Talks</a> ·
+  <a href="https://chimi.pro/proyectos">Case studies</a> ·
+  <a href="https://chimi.pro/podcast">Podcast</a> ·
+  <a href="https://www.chimichurreria.com/">Newsletter</a> ·
+  <a href="https://linkedin.com/in/npatarino">LinkedIn</a>
+</p>
+
+## Hi, I'm Nico.
+
+Staff+ Mobile Engineer based in Madrid. Thirteen years building Android, iOS and React Native apps, nearly five of them as **Staff Mobile Engineer at Eventbrite**, on the mobile platform behind apps with around 90 M monthly users. I've been speaking at conferences since 2013, I host the **Chimichurri Code** podcast, and I write for engineers who already know how to code and want to know where they're heading.
+
+My topic is the jump from senior to Staff+. It isn't "senior, but more". It's a different game. I explain it from the code when it helps, and from reading the system most of the time.
+
+<sub>Most of my talks, writing and podcast are in Spanish. Mentoring and talks are available in Spanish or English.</sub>
+
+### Now · November 2026
+
+- **1:1 mentoring** for senior engineers and tech leads growing on the IC track. It starts with a free 30-minute career design session. [How it works](https://chimi.pro/mentorias).
+- **Talks** for your event, in Spanish or English. [Archive and info for organizers](https://chimi.pro/charlas#organizadores).
+
+## What I built
+
+Case studies with the problem, what we decided, what went wrong and what I'd do differently. <sub>(in Spanish)</sub>
+
+| Case | In one line |
+|---|---|
+| [From monthly to weekly releases](https://chimi.pro/proyectos/de-releases-mensuales-a-semanales) | Shipping every week on apps with around 90 M monthly users, and what we broke along the way. |
+| [From native to React Native without breaking the team](https://chimi.pro/proyectos/de-nativo-a-react-native) | From a small native team to a mobile community of 100+ contributors across about 10 teams. |
+| [Measuring what matters with Time-to-Interact](https://chimi.pro/proyectos/medir-time-to-interact) | One tracker for Android, iOS and React Native, so performance debates run on data. |
+| [Over-the-air localization](https://chimi.pro/proyectos/localizacion-over-the-air) | Changing a string in twelve languages went from a week to seconds. |
+| [A rebrand as interim EM](https://chimi.pro/proyectos/rebrand-como-interim-em) | Kill switches, rollback and hotfix playbooks, so the launch didn't hang on a single date. |
+| [Accessibility with Axe in CI](https://chimi.pro/proyectos/accesibilidad-axe-y-rag) | Axe in CI/CD plus an AI (RAG) pipeline that proposes fixes a person reviews. |
+| [“Draw your search” at idealista](https://chimi.pro/proyectos/dibuja-tu-busqueda-idealista) | A 2016 feature that's still alive, refactored in phases instead of rewritten. |
+
+<details>
+<summary><b>Career</b> (2009 – 2026)</summary>
+<br>
+
+| Period | Role | Where |
+|---|---|---|
+| 2021 – 2026 | Staff Mobile Engineer · Interim EM for the app rebrand | Eventbrite |
+| 2020 – 2021 | Principal Android Engineer | Tymit |
+| 2018 – 2020 | Senior Software Engineer | Tuenti (Telefónica) |
+| 2015 – 2018 | Android Tech Lead | idealista |
+| 2014 – 2015 | Android Tech Lead | Techedge |
+| 2013 – 2014 | Senior Android Developer | Qualcomm |
+| 2011 – 2013 | Product Mobile Manager / Android | Nibble Software (Wifipass, 5 M+ downloads) |
+| 2009 | J2EE Web Developer (intern) | Sun Microsystems |
+
+Computer Engineering at Universidad Carlos III de Madrid, with an Erasmus year at TU Graz. Full story at [chimi.pro/sobre-mi](https://chimi.pro/sobre-mi).
+
+</details>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/npatarino/hey-you"><img src="assets/project-hey-you.jpg" alt="Hey You! alert: a full red screen with a countdown and a Join meeting button"></a>
+      <h3><a href="https://github.com/npatarino/hey-you">Hey You!</a></h3>
+      One minute before every meeting, your whole screen turns red. A macOS menu-bar app that reads Google Calendar.<br>
+      <sub>Swift 6 · SwiftUI + AppKit · The Composable Architecture · heading to the Mac App Store</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://techconf.es"><img src="assets/project-techconf.jpg" alt="TechConf: list of upcoming tech conferences in Spain"></a>
+      <h3><a href="https://github.com/npatarino/tech-conferences-spain">TechConf</a></h3>
+      Software conferences in Spain, curated by the community: 171 events and 364 editions, with calendar, map and insights.<br>
+      <sub>Astro · Markdown + YAML · <a href="https://techconf.es">techconf.es</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/npatarino/cv-talks"><img src="assets/project-talks.jpg" alt="Cover slide of the talk El mito de la productividad tóxica in the cv-talks player"></a>
+      <h3><a href="https://github.com/npatarino/cv-talks">cv-talks</a></h3>
+      My local-first slide system: every talk is Markdown versioned in Git, with an editor, speaker view, phone remote and offline mode.<br>
+      <sub>Eleventy · Bun · 43 templates · <a href="https://talks.chimi.pro">talks.chimi.pro</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/npatarino/cv-design-system"><img src="assets/project-design-system.jpg" alt="The color recipes of the Chimichurri Code design system"></a>
+      <h3><a href="https://github.com/npatarino/cv-design-system">Chimi design system</a></h3>
+      Single source of truth for tokens, fonts, color recipes, site chrome and SEO across the whole ecosystem. Light and dark themes from the same JSON.<br>
+      <sub>Style Dictionary v4 · CSS custom properties · Astro · <a href="https://www.npmjs.com/package/@chimichurricode/design-system">npm</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chimi.pro"><img src="assets/project-chimi-pro.jpg" alt="chimi.pro home page"></a>
+      <h3><a href="https://chimi.pro">chimi.pro</a></h3>
+      My site: articles, talks, podcast, engineering case studies and mentoring. Static, with search, RSS and light/dark mode.<br>
+      <sub>Astro 5 · Preact · Pagefind · Cloudflare Workers</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://brand.chimi.pro"><img src="assets/project-brand.jpg" alt="Cover of the Chimichurri Code brand book"></a>
+      <h3><a href="https://brand.chimi.pro">Chimichurri / Brand</a></h3>
+      A living brand book: mission, voice, logo, color, type, social templates and print material. Every piece has to be defensible before it ships.<br>
+      <sub>Astro · built on the design system</sub>
+    </td>
+  </tr>
+</table>
+
+**Small tools**, all running 100 % in the browser: [reCall4Papers](https://recall.chimi.pro) (structured feedback on your talk proposal) · [Simple Scrum Poker](https://poker.chimi.pro) · [Simple JSON Diff](https://simple-json-diff.chimi.pro) · [Simple Web Validator](https://simple-web-validator.chimi.pro) · [Simple PDF Converter](https://pdf.chimi.pro) · [Simple Radar Skills](https://radar.chimi.pro) · [Simple Font Tester](https://fonts.chimi.pro)
+
+## Talks
+
+More than ten years on stage: T3chFest, Commit Conf, Codemotion, mDevConf, Greach, DevFests, GDG Latam and meetups. I used to talk about Android architecture. These days it's mostly about growing without burning out.
+
+| Year | Talk | Where |
+|---|---|---|
+| 2026 | [El mito de la productividad tóxica](https://chimi.pro/charlas/el-mito-de-la-productividad-toxica) <sub>(The myth of toxic productivity)</sub> | T3chFest · Commit Conf · FresON Fest (GDG Aranjuez DevFest) |
+| 2025 | [Lo que Dante nunca escribió](https://chimi.pro/charlas/lo-que-dante-nunca-escribio-una-guia-divina-para-documentar-el-infierno-del-codi) <sub>(a divine guide to documenting code hell)</sub> | Codemotion |
+| 2025 | [Cuando el ego se disfraza de lógica](https://chimi.pro/charlas/cuando-el-ego-se-disfraza-de-logica) <sub>(When ego dresses up as logic)</sub> | FredCon · Sirviendo Código |
+| 2024 | [El programador consciente](https://chimi.pro/charlas/el-programador-consciente) <sub>(The self-aware programmer)</sub> | TofuConf · T3chFest 2025 · Commit Conf 2025 |
+| 2024 | [Los siete pecados capitales de mobile](https://chimi.pro/charlas/los-siete-pecados-capitales-de-mobile) <sub>(The seven deadly sins of mobile)</sub> | mDevConf |
+| 2023 | [Caballos, trenes e hyperloop de releases](https://chimi.pro/charlas/caballos-trenes-e-hyperloop-de-releases) <sub>(Horses, trains and the release hyperloop)</sub> | Commit Conf |
+| 2022 | [El error de hacerte mánager](https://chimi.pro/charlas/el-error-de-hacerte-manager) <sub>(The mistake of becoming a manager)</sub> | LicorcaConf · Commit Conf 2023 |
+| 2019 | [The Big Bang Category Theory](https://chimi.pro/charlas/the-big-bang-category-theory) | T3chFest · Commit Conf · Asturias DevFest |
+| 2018 | [When Clean Architecture met Kotlin](https://chimi.pro/charlas/when-clean-architecture-met-kotlin) | T3chFest · Greach Conf 2019 |
+| 2017 | [Sin refactor no hay paraíso](https://chimi.pro/charlas/sin-refactor-no-hay-paraiso) <sub>(No paradise without refactoring)</sub> | T3chFest |
+
+[All 26 talks since 2013 →](https://chimi.pro/charlas)
+
+## Community
+
+- **Chimichurri Code** (2020 – today): podcast, newsletter and community for Spanish-speaking engineers moving from senior to Staff+.
+- **[rockndroid](https://github.com/rockndroid)** (since 2018): I co-organize the Android community in Madrid, formerly the Madrid Android Developer Group.
+- **droidcon Madrid 2019**: part of the organizing team; I opened the event with [“Welcome to #dcMadrid19”](https://chimi.pro/charlas/welcome-to-dcmadrid19).
+- **MC** of track 4 at Codemotion. [Why being an MC isn't just introducing speakers](https://chimi.pro/blog/2026-04-codemotion-mc) <sub>(in Spanish)</sub>.
+
+## Podcast · Chimichurri Code
+
+Conversations in Spanish with people who build digital products: what their day-to-day looks like, what keeps them up at night and what working as a team means to them. Five seasons and 43 episodes, with guests from Google, Spotify, Twitter, Cabify, Glovo, Thoughtworks, eDreams and more.
+
+[Spotify](https://podcasters.spotify.com/pod/show/chimichurri) · [YouTube](https://youtube.com/@chimichurricode) · [All episodes](https://chimi.pro/podcast) · Start here: [“Who's who: tech leads”](https://chimi.pro/podcast/3x1-quien-es-quien-tech-leads)
+
+## Writing
+
+In **[La Chimichurrería](https://www.chimichurreria.com/)**, my newsletter, and on [chimi.pro](https://chimi.pro/archivo). <sub>(in Spanish)</sub>
+
+<!-- BLOG-POST-LIST:START -->
+- [Ser MC no va solo de presentar speakers](https://chimi.pro/blog/2026-04-codemotion-mc) · Apr 2026
+- [¡Un aplauso para el asador!](https://chimi.pro/blog/2024-05-un-aplauso-para-el-asador) · May 2024
+- [01. Empezamos mal.](https://chimi.pro/blog/2024-05-kodak-momento-perfecto) · May 2024
+<!-- BLOG-POST-LIST:END -->
+
+## What I work with
+
+- **Mobile:** Android, iOS/Swift, Kotlin (MVI), Java, React Native, TypeScript.
+- **Engineering:** mobile architecture, modularization, testing, CI/CD, release trains, feature flags and OTA updates.
+- **Leadership:** design docs, RFCs and ADRs, system design, feedback, mentoring, senior/staff interview panels.
+- **Quality and data:** accessibility (Axe), applied AI (RAG), app metrics, crash-free rate, Sentry and Datadog.
+- **Languages:** native Spanish, professional English.
+
+## Let's talk
+
+For a talk at your event, mentoring or just to say hi: [chimi.pro/contacto](https://chimi.pro/contacto) or [hola@chimi.pro](mailto:hola@chimi.pro).
+
+[LinkedIn](https://linkedin.com/in/npatarino) · [X / Twitter](https://twitter.com/npatarino) · [Bluesky](https://bsky.app/profile/npatarino.bsky.social) · [YouTube](https://youtube.com/@chimichurricode) · [Instagram](https://www.instagram.com/npatarino)
+
+<sub>“From executing work to creating leverage.”</sub>
