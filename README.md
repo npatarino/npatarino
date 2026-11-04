@@ -69,7 +69,7 @@ What I'm working on. Cards marked “private repo” have no public code; they l
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/project-sukaro.jpg" alt="Sukaro web dashboard rendered with sample data: current glucose, time in range and a 12-hour chart with insulin, meal and walk markers">
+      <img src="assets/project-sukaro.jpg" alt="Three Sukaro Android screens rendered with sample data: current glucose with a daily chart, insulin reports and time in range">
       <h3>Sukaro</h3>
       A glucose tracker for living with type 1 diabetes. It pulls FreeStyle Libre readings from LibreView and shows them next to the insulin, food, workouts and weight you log, with medication reminders and time-in-range reports.<br>
       <sub>Kotlin · Jetpack Compose · Room · Firebase + Cloud Functions · React web dashboard · private repo</sub>
@@ -184,7 +184,7 @@ Small products I build and keep running. The web tools share the design system a
       <sub>Python · Ollama · faster-whisper · Gmail API · private repo</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/project-pipewatcher.jpg" alt="PipeWatcher app icon and name">
+      <img src="assets/project-pipewatcher.jpg" alt="Three PipeWatcher Android screens with sample data: pipelines list in light and dark, and workflow details">
       <h4>PipeWatcher</h4>
       An Android app to watch CircleCI pipelines from your phone: status, workflows, jobs and step logs, for several projects.<br>
       <sub>Kotlin · Jetpack Compose · Hilt · CircleCI API v2 · private repo</sub>
