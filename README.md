@@ -62,35 +62,37 @@ Computer Engineering at Universidad Carlos III de Madrid, with an Erasmus year a
 
 </details>
 
-## Projects
+## Building now
+
+What I'm working on. Cards marked “private repo” have no public code; they link to the live product when there is one.
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-sukaro.jpg" alt="Sukaro web dashboard rendered with sample data: current glucose, time in range and a 12-hour chart with insulin, meal and walk markers">
+      <h3>Sukaro</h3>
+      A glucose tracker for living with type 1 diabetes. It pulls FreeStyle Libre readings from LibreView and shows them next to the insulin, food, workouts and weight you log, with medication reminders and time-in-range reports.<br>
+      <sub>Kotlin · Jetpack Compose · Room · Firebase + Cloud Functions · React web dashboard · private repo</sub>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/npatarino/hey-you"><img src="assets/project-hey-you.jpg" alt="Hey You! alert: a full red screen with a countdown and a Join meeting button"></a>
       <h3><a href="https://github.com/npatarino/hey-you">Hey You!</a></h3>
       One minute before every meeting, your whole screen turns red. A macOS menu-bar app that reads Google Calendar.<br>
       <sub>Swift 6 · SwiftUI + AppKit · The Composable Architecture · heading to the Mac App Store</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://techconf.es"><img src="assets/project-techconf.jpg" alt="TechConf: list of upcoming tech conferences in Spain"></a>
-      <h3><a href="https://github.com/npatarino/tech-conferences-spain">TechConf</a></h3>
-      Software conferences in Spain, curated by the community: 171 events and 364 editions, with calendar, map and insights.<br>
-      <sub>Astro · Markdown + YAML · <a href="https://techconf.es">techconf.es</a></sub>
-    </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-chimi-life.jpg" alt="Illustration of the Chimi Life vault: type folders on one side, the agent harness with personas, specs, skills and scripts on the other">
+      <h3>Chimi Life</h3>
+      My second brain, run like a codebase: one Obsidian vault in Git where folders say what a note is, every rule is an OpenSpec spec, and AI agents work through shared personas, skills and Python scripts.<br>
+      <sub>Obsidian · Markdown + YAML · OpenSpec · Python · AI agent harness · private repo</sub>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/npatarino/cv-talks"><img src="assets/project-talks.jpg" alt="Cover slide of the talk El mito de la productividad tóxica in the cv-talks player"></a>
       <h3><a href="https://github.com/npatarino/cv-talks">cv-talks</a></h3>
       My local-first slide system: every talk is Markdown versioned in Git, with an editor, speaker view, phone remote and offline mode.<br>
       <sub>Eleventy · Bun · 43 templates · <a href="https://talks.chimi.pro">talks.chimi.pro</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/npatarino/cv-design-system"><img src="assets/project-design-system.jpg" alt="The color recipes of the Chimichurri Code design system"></a>
-      <h3><a href="https://github.com/npatarino/cv-design-system">Chimi design system</a></h3>
-      Single source of truth for tokens, fonts, color recipes, site chrome and SEO across the whole ecosystem. Light and dark themes from the same JSON.<br>
-      <sub>Style Dictionary v4 · CSS custom properties · Astro · <a href="https://www.npmjs.com/package/@chimichurricode/design-system">npm</a></sub>
     </td>
   </tr>
   <tr>
@@ -101,20 +103,40 @@ Computer Engineering at Universidad Carlos III de Madrid, with an Erasmus year a
       <sub>Astro 7 · Preact · Pagefind · Cloudflare Workers</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/npatarino/cv-design-system"><img src="assets/project-design-system.jpg" alt="The color recipes of the Chimichurri Code design system"></a>
+      <h3><a href="https://github.com/npatarino/cv-design-system">Chimi design system</a></h3>
+      Single source of truth for tokens, fonts, color recipes, site chrome and SEO across the whole ecosystem. Light and dark themes from the same JSON.<br>
+      <sub>Style Dictionary v4 · CSS custom properties · Astro · <a href="https://www.npmjs.com/package/@chimichurricode/design-system">npm</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://brand.chimi.pro"><img src="assets/project-brand.jpg" alt="Cover of the Chimichurri Code brand book"></a>
       <h3><a href="https://brand.chimi.pro">Chimichurri / Brand</a></h3>
       A living brand book: mission, voice, logo, color, type, social templates and print material. Every piece has to be defensible before it ships.<br>
       <sub>Astro · built on the design system</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://techconf.es"><img src="assets/project-techconf.jpg" alt="TechConf: list of upcoming tech conferences in Spain"></a>
+      <h3><a href="https://github.com/npatarino/tech-conferences-spain">TechConf</a></h3>
+      Software conferences in Spain, curated by the community: 171 events and 364 editions, with calendar, map and insights.<br>
+      <sub>Astro · Markdown + YAML · <a href="https://techconf.es">techconf.es</a></sub>
     </td>
   </tr>
 </table>
 
 ## Tools I run
 
-Small products I build and keep running on the same design system. The code lives in private repos; the tools are free to use.
+Small products I build and keep running. The web tools share the design system and are free to use. robonico and PipeWatcher are side projects with no public release yet. All of the code lives in private repos.
 
 <table>
   <tr>
+    <td width="33%" valign="top">
+      <a href="https://fonts.chimi.pro"><img src="assets/tool-fonts.jpg" alt="Simple Font Tester library: one card per font family showing the same sample sentence"></a>
+      <h4><a href="https://fonts.chimi.pro">Simple Font Tester</a></h4>
+      Try typefaces with your own text, compare them side by side and preview them inside the design system recipes.<br>
+      <sub>Astro · Preact · opentype.js · <a href="https://fonts.chimi.pro">fonts.chimi.pro</a></sub>
+    </td>
     <td width="33%" valign="top">
       <a href="https://recall.chimi.pro"><img src="assets/tool-recall.jpg" alt="reCall4Papers analysing a talk proposal: title verdict, alternatives and length"></a>
       <h4><a href="https://recall.chimi.pro">reCall4Papers</a></h4>
@@ -127,14 +149,14 @@ Small products I build and keep running on the same design system. The code live
       Real-time planning poker: blind voting, auto-reveal, divergence rounds and a QR invite. No sign-up.<br>
       <sub>Astro · Preact · Firebase · <a href="https://poker.chimi.pro">poker.chimi.pro</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://pdf.chimi.pro"><img src="assets/tool-pdf.jpg" alt="Simple PDF Converter showing three PDF pages converted to images"></a>
       <h4><a href="https://pdf.chimi.pro">Simple PDF Converter</a></h4>
       PDF to images, text or Markdown, plus split and merge. Your files never leave the browser.<br>
       <sub>Astro · Preact · PDF.js · <a href="https://pdf.chimi.pro">pdf.chimi.pro</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://simple-json-diff.chimi.pro"><img src="assets/tool-json-diff.jpg" alt="Simple JSON Diff tree with added, removed, moved and type-changed values"></a>
       <h4><a href="https://simple-json-diff.chimi.pro">Simple JSON Diff</a></h4>
@@ -147,11 +169,25 @@ Small products I build and keep running on the same design system. The code live
       One URL in, and it checks social cards, JSON-LD, sitemap, favicons and headers.<br>
       <sub>Astro · Preact · <a href="https://simple-web-validator.chimi.pro">simple-web-validator.chimi.pro</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://radar.chimi.pro"><img src="assets/tool-radar.jpg" alt="Simple Radar Skills chart against Google engineering levels"></a>
       <h4><a href="https://radar.chimi.pro">Simple Radar Skills</a></h4>
       Plot your skills against seven career frameworks (Google, Meta, Spotify…) and export the radar as an image.<br>
       <sub>Astro · Preact · <a href="https://radar.chimi.pro">radar.chimi.pro</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/project-robonico.jpg" alt="Illustration of robonico: a Telegram bot routing messages to a local LLM, Whisper, Gmail, Google Calendar and ElevenLabs">
+      <h4>robonico</h4>
+      My personal assistant on Telegram: a local LLM with my context, voice-note transcription, inbox triage, daily schedule and spoken replies.<br>
+      <sub>Python · Ollama · faster-whisper · Gmail API · private repo</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/project-pipewatcher.jpg" alt="PipeWatcher app icon and name">
+      <h4>PipeWatcher</h4>
+      An Android app to watch CircleCI pipelines from your phone: status, workflows, jobs and step logs, for several projects.<br>
+      <sub>Kotlin · Jetpack Compose · Hilt · CircleCI API v2 · private repo</sub>
     </td>
   </tr>
 </table>
