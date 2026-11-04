@@ -98,7 +98,7 @@ Computer Engineering at Universidad Carlos III de Madrid, with an Erasmus year a
       <a href="https://chimi.pro"><img src="assets/project-chimi-pro.jpg" alt="chimi.pro home page"></a>
       <h3><a href="https://chimi.pro">chimi.pro</a></h3>
       My site: articles, talks, podcast, engineering case studies and mentoring. Static, with search, RSS and light/dark mode.<br>
-      <sub>Astro 5 · Preact · Pagefind · Cloudflare Workers</sub>
+      <sub>Astro 7 · Preact · Pagefind · Cloudflare Workers</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://brand.chimi.pro"><img src="assets/project-brand.jpg" alt="Cover of the Chimichurri Code brand book"></a>
@@ -109,7 +109,52 @@ Computer Engineering at Universidad Carlos III de Madrid, with an Erasmus year a
   </tr>
 </table>
 
-**Small tools**, all running 100 % in the browser: [reCall4Papers](https://recall.chimi.pro) (structured feedback on your talk proposal) · [Simple Scrum Poker](https://poker.chimi.pro) · [Simple JSON Diff](https://simple-json-diff.chimi.pro) · [Simple Web Validator](https://simple-web-validator.chimi.pro) · [Simple PDF Converter](https://pdf.chimi.pro) · [Simple Radar Skills](https://radar.chimi.pro) · [Simple Font Tester](https://fonts.chimi.pro)
+## Tools I run
+
+Small products I build and keep running on the same design system. The code lives in private repos; the tools are free to use.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://recall.chimi.pro"><img src="assets/tool-recall.jpg" alt="reCall4Papers analysing a talk proposal: title verdict, alternatives and length"></a>
+      <h4><a href="https://recall.chimi.pro">reCall4Papers</a></h4>
+      Paste your talk title and abstract and get a critical review before you send it to a CFP, plus rewrites in seven styles.<br>
+      <sub>Astro · Claude API · <a href="https://recall.chimi.pro">recall.chimi.pro</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://poker.chimi.pro"><img src="assets/tool-poker.jpg" alt="A Simple Scrum Poker room with every vote revealed around the table"></a>
+      <h4><a href="https://poker.chimi.pro">Simple Scrum Poker</a></h4>
+      Real-time planning poker: blind voting, auto-reveal, divergence rounds and a QR invite. No sign-up.<br>
+      <sub>Astro · Preact · Firebase · <a href="https://poker.chimi.pro">poker.chimi.pro</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://pdf.chimi.pro"><img src="assets/tool-pdf.jpg" alt="Simple PDF Converter showing three PDF pages converted to images"></a>
+      <h4><a href="https://pdf.chimi.pro">Simple PDF Converter</a></h4>
+      PDF to images, text or Markdown, plus split and merge. Your files never leave the browser.<br>
+      <sub>Astro · Preact · PDF.js · <a href="https://pdf.chimi.pro">pdf.chimi.pro</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://simple-json-diff.chimi.pro"><img src="assets/tool-json-diff.jpg" alt="Simple JSON Diff tree with added, removed, moved and type-changed values"></a>
+      <h4><a href="https://simple-json-diff.chimi.pro">Simple JSON Diff</a></h4>
+      Compares two JSON documents ignoring key order, spots moved array items and summarises breaking changes.<br>
+      <sub>Astro · Preact · <a href="https://simple-json-diff.chimi.pro">simple-json-diff.chimi.pro</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://simple-web-validator.chimi.pro"><img src="assets/tool-web-validator.jpg" alt="Simple Web Validator listing the JSON-LD blocks found on a site"></a>
+      <h4><a href="https://simple-web-validator.chimi.pro">Simple Web Validator</a></h4>
+      One URL in, and it checks social cards, JSON-LD, sitemap, favicons and headers.<br>
+      <sub>Astro · Preact · <a href="https://simple-web-validator.chimi.pro">simple-web-validator.chimi.pro</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://radar.chimi.pro"><img src="assets/tool-radar.jpg" alt="Simple Radar Skills chart against Google engineering levels"></a>
+      <h4><a href="https://radar.chimi.pro">Simple Radar Skills</a></h4>
+      Plot your skills against seven career frameworks (Google, Meta, Spotify…) and export the radar as an image.<br>
+      <sub>Astro · Preact · <a href="https://radar.chimi.pro">radar.chimi.pro</a></sub>
+    </td>
+  </tr>
+</table>
 
 ## Talks
 
