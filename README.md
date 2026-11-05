@@ -74,7 +74,7 @@ What I'm working on. Cards marked “private repo” have no public code; they l
       <img src="assets/project-sukaro.jpg" alt="Three Sukaro Android screens rendered with sample data: current glucose with a daily chart, insulin reports and time in range">
       <h3>Sukaro</h3>
       A glucose tracker for living with type 1 diabetes. It pulls FreeStyle Libre readings from LibreView and shows them next to the insulin, food, workouts and weight you log, with medication reminders and time-in-range reports.<br>
-      <sub>Kotlin · Jetpack Compose · Room · Firebase + Cloud Functions · React web dashboard · built with AI agents · private repo</sub>
+      <sub>Kotlin · Jetpack Compose · Room · Firebase + Cloud Functions · React web dashboard · 100% built by AI agents inside a custom harness · private repo</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/npatarino/hey-you"><img src="assets/project-hey-you.jpg" alt="Hey You! alert: a full red screen with a countdown and a Join meeting button"></a>
@@ -134,13 +134,14 @@ I treat AI agents as part of the team, so they get what any teammate gets: a spe
 | Piece | What it does | Where it lives |
 |---|---|---|
 | **cv-harness** | My multi-agent harness, installed into every repo. Lead, Researcher, Developer and Validator roles, a handoff protocol between sessions, a validator gate before merging, an environment doctor and shared agent skills. | private repo, used by all `cv-*` projects |
+| **A 100% agent-built app** | Sukaro (Android app, web dashboard and Cloud Functions) was written entirely by agents (Claude Code, Cursor and Antigravity) inside a harness I designed for it: ten architecture guides the agents must follow (golden rules, MVI contracts, modularization, data and domain layers, DI, navigation, testing), runbooks for deploying functions, syncing data, reading logs and shipping to Google Play, and OpenSpec skills for every change. My job is the spec, the architecture and the review. | Sukaro |
 | **Spec first, then code** | Every change starts as an [OpenSpec](https://github.com/Fission-AI/OpenSpec) proposal (proposal, design, specs, tasks). Agents implement the tasks; the change is archived when it ships. | Sukaro, Chimi Life, design system, shared packages |
 | **PRD → plan → agent** | Hey You! was built by a coding agent working milestone by milestone from a product spec and a technical plan, with tests for every reducer and an honest QA report at the end. All 20 commits of the build were co-authored with Claude Code. | [Hey You!](https://github.com/npatarino/hey-you) |
 | **Agent skills per repo** | Skills so an agent can start the servers, build, test, format decks or publish a Play Store draft without me explaining it every time. | cv-talks, Sukaro, Chimi Life |
 | **One rulebook, every IDE** | A single `AGENTS.md` synced to Claude Code, Cursor, Windsurf and Copilot, with personas (writer, reader, auditor) and specs for the vault's conventions. | Chimi Life |
 | **AI inside the product** | reCall4Papers reviews talk proposals with the Claude API. robonico is my personal agent: local LLMs with Ollama, speech-to-text, Gmail triage and a synthetic voice. | [reCall4Papers](https://recall.chimi.pro), robonico |
 
-In numbers: 188 of the 245 commits in cv-talks, 83 of 109 in Chimi Life and 184 of 400 in the monorepo the Chimi sites grew out of were co-authored with Claude Code or Cursor. The rest is me.
+In numbers, counting only commits that carry an agent co-author tag (not every agent adds one, so this undercounts): 188 of the 245 commits in cv-talks, 83 of 109 in Chimi Life and 184 of 400 in the monorepo the Chimi sites grew out of.
 
 ## Tools I run
 
