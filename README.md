@@ -22,6 +22,8 @@ Staff+ Mobile Engineer based in Madrid. Thirteen years building Android, iOS and
 
 My topic is the jump from senior to Staff+. It isn't "senior, but more". It's a different game. I explain it from the code when it helps, and from reading the system most of the time.
 
+I also build. Apps, and the AI processes behind them: most of what you see below was written with coding agents (Claude Code and Cursor) working from specs I write first, and some of it is AI itself. [How I build with AI](#how-i-build-with-ai).
+
 <sub>Most of my talks, writing and podcast are in Spanish. Mentoring and talks are available in Spanish or English.</sub>
 
 ### Now · November 2026
@@ -72,13 +74,13 @@ What I'm working on. Cards marked “private repo” have no public code; they l
       <img src="assets/project-sukaro.jpg" alt="Three Sukaro Android screens rendered with sample data: current glucose with a daily chart, insulin reports and time in range">
       <h3>Sukaro</h3>
       A glucose tracker for living with type 1 diabetes. It pulls FreeStyle Libre readings from LibreView and shows them next to the insulin, food, workouts and weight you log, with medication reminders and time-in-range reports.<br>
-      <sub>Kotlin · Jetpack Compose · Room · Firebase + Cloud Functions · React web dashboard · private repo</sub>
+      <sub>Kotlin · Jetpack Compose · Room · Firebase + Cloud Functions · React web dashboard · built with AI agents · private repo</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/npatarino/hey-you"><img src="assets/project-hey-you.jpg" alt="Hey You! alert: a full red screen with a countdown and a Join meeting button"></a>
       <h3><a href="https://github.com/npatarino/hey-you">Hey You!</a></h3>
       One minute before every meeting, your whole screen turns red. A macOS menu-bar app that reads Google Calendar.<br>
-      <sub>Swift 6 · SwiftUI + AppKit · The Composable Architecture · heading to the Mac App Store</sub>
+      <sub>Swift 6 · SwiftUI + AppKit · The Composable Architecture · built end to end with Claude Code · heading to the Mac App Store</sub>
     </td>
   </tr>
   <tr>
@@ -92,7 +94,7 @@ What I'm working on. Cards marked “private repo” have no public code; they l
       <a href="https://github.com/npatarino/cv-talks"><img src="assets/project-talks.jpg" alt="Cover slide of the talk El mito de la productividad tóxica in the cv-talks player"></a>
       <h3><a href="https://github.com/npatarino/cv-talks">cv-talks</a></h3>
       My local-first slide system: every talk is Markdown versioned in Git, with an editor, speaker view, phone remote and offline mode.<br>
-      <sub>Eleventy · Bun · 43 templates · <a href="https://talks.chimi.pro">talks.chimi.pro</a></sub>
+      <sub>Eleventy · Bun · 43 templates · built with AI agents · <a href="https://talks.chimi.pro">talks.chimi.pro</a></sub>
     </td>
   </tr>
   <tr>
@@ -106,7 +108,7 @@ What I'm working on. Cards marked “private repo” have no public code; they l
       <a href="https://github.com/npatarino/cv-design-system"><img src="assets/project-design-system.jpg" alt="The color recipes of the Chimichurri Code design system"></a>
       <h3><a href="https://github.com/npatarino/cv-design-system">Chimi design system</a></h3>
       Single source of truth for tokens, fonts, color recipes, site chrome and SEO across the whole ecosystem. Light and dark themes from the same JSON.<br>
-      <sub>Style Dictionary v4 · CSS custom properties · Astro · <a href="https://www.npmjs.com/package/@chimichurricode/design-system">npm</a></sub>
+      <sub>Style Dictionary v4 · CSS custom properties · Astro · spec-driven with OpenSpec · <a href="https://www.npmjs.com/package/@chimichurricode/design-system">npm</a></sub>
     </td>
   </tr>
   <tr>
@@ -125,6 +127,21 @@ What I'm working on. Cards marked “private repo” have no public code; they l
   </tr>
 </table>
 
+## How I build with AI
+
+I treat AI agents as part of the team, so they get what any teammate gets: a spec, roles, conventions, a definition of done and someone who reviews the result. These are the pieces, all in daily use.
+
+| Piece | What it does | Where it lives |
+|---|---|---|
+| **cv-harness** | My multi-agent harness, installed into every repo. Lead, Researcher, Developer and Validator roles, a handoff protocol between sessions, a validator gate before merging, an environment doctor and shared agent skills. | private repo, used by all `cv-*` projects |
+| **Spec first, then code** | Every change starts as an [OpenSpec](https://github.com/Fission-AI/OpenSpec) proposal (proposal, design, specs, tasks). Agents implement the tasks; the change is archived when it ships. | Sukaro, Chimi Life, design system, shared packages |
+| **PRD → plan → agent** | Hey You! was built by a coding agent working milestone by milestone from a product spec and a technical plan, with tests for every reducer and an honest QA report at the end. All 20 commits of the build were co-authored with Claude Code. | [Hey You!](https://github.com/npatarino/hey-you) |
+| **Agent skills per repo** | Skills so an agent can start the servers, build, test, format decks or publish a Play Store draft without me explaining it every time. | cv-talks, Sukaro, Chimi Life |
+| **One rulebook, every IDE** | A single `AGENTS.md` synced to Claude Code, Cursor, Windsurf and Copilot, with personas (writer, reader, auditor) and specs for the vault's conventions. | Chimi Life |
+| **AI inside the product** | reCall4Papers reviews talk proposals with the Claude API. robonico is my personal agent: local LLMs with Ollama, speech-to-text, Gmail triage and a synthetic voice. | [reCall4Papers](https://recall.chimi.pro), robonico |
+
+In numbers: 188 of the 245 commits in cv-talks, 83 of 109 in Chimi Life and 184 of 400 in the monorepo the Chimi sites grew out of were co-authored with Claude Code or Cursor. The rest is me.
+
 ## Tools I run
 
 Small products I build and keep running. The web tools share the design system and are free to use. robonico and PipeWatcher are side projects with no public release yet. All of the code lives in private repos.
@@ -141,7 +158,7 @@ Small products I build and keep running. The web tools share the design system a
       <a href="https://recall.chimi.pro"><img src="assets/tool-recall.jpg" alt="reCall4Papers analysing a talk proposal: title verdict, alternatives and length"></a>
       <h4><a href="https://recall.chimi.pro">reCall4Papers</a></h4>
       Paste your talk title and abstract and get a critical review before you send it to a CFP, plus rewrites in seven styles.<br>
-      <sub>Astro · Claude API · <a href="https://recall.chimi.pro">recall.chimi.pro</a></sub>
+      <sub>Astro · Claude API · AI product · <a href="https://recall.chimi.pro">recall.chimi.pro</a></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://poker.chimi.pro"><img src="assets/tool-poker.jpg" alt="A Simple Scrum Poker room with every vote revealed around the table"></a>
@@ -181,7 +198,7 @@ Small products I build and keep running. The web tools share the design system a
       <img src="assets/project-robonico.jpg" alt="Illustration of robonico: a Telegram bot routing messages to a local LLM, Whisper, Gmail, Google Calendar and ElevenLabs">
       <h4>robonico</h4>
       My personal assistant on Telegram: a local LLM with my context, voice-note transcription, inbox triage, daily schedule and spoken replies.<br>
-      <sub>Python · Ollama · faster-whisper · Gmail API · private repo</sub>
+      <sub>Python · Ollama · faster-whisper · Gmail API · AI product · private repo</sub>
     </td>
     <td width="33%" valign="top">
       <img src="assets/project-pipewatcher.jpg" alt="Three PipeWatcher Android screens with sample data: pipelines list in light and dark, and workflow details">
@@ -239,7 +256,8 @@ In **[La Chimichurrería](https://www.chimichurreria.com/)**, my newsletter, and
 - **Mobile:** Android, iOS/Swift, Kotlin (MVI), Java, React Native, TypeScript.
 - **Engineering:** mobile architecture, modularization, testing, CI/CD, release trains, feature flags and OTA updates.
 - **Leadership:** design docs, RFCs and ADRs, system design, feedback, mentoring, senior/staff interview panels.
-- **Quality and data:** accessibility (Axe), applied AI (RAG), app metrics, crash-free rate, Sentry and Datadog.
+- **AI:** coding agents (Claude Code, Cursor), spec-driven development with OpenSpec, multi-agent harnesses and agent skills, Claude API, local LLMs with Ollama, RAG.
+- **Quality and data:** accessibility (Axe), app metrics, crash-free rate, Sentry and Datadog.
 - **Languages:** native Spanish, professional English.
 
 ## Let's talk
