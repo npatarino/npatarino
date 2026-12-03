@@ -22,11 +22,11 @@ Staff+ Mobile Engineer based in Madrid. Thirteen years building Android, iOS and
 
 My topic is the jump from senior to Staff+. It isn't "senior, but more". It's a different game. I explain it from the code when it helps, and from reading the system most of the time.
 
-I also build. Apps, and the AI processes behind them: most of what you see below was written with coding agents (Claude Code and Cursor) working from specs I write first, and some of it is AI itself. [How I build with AI](#how-i-build-with-ai).
+I also build. Apps, and the AI processes behind them: most of what you see below was written with coding agents (Claude Code and Cursor) working from specs I write first, and some of it is AI itself. Lately I've gone one step further: an **Android factory** where agents take a ticket all the way to a reviewed pull request, and an office where I watch them work. [How I build with AI](#how-i-build-with-ai).
 
 <sub>Most of my talks, writing and podcast are in Spanish. Mentoring and talks are available in Spanish or English.</sub>
 
-### Now · November 2026
+### Now · December 2026
 
 - **1:1 mentoring** for senior engineers and tech leads growing on the IC track. It starts with a free 30-minute career design session. [How it works](https://chimi.pro/mentorias).
 - **Talks** for your event, in Spanish or English. [Archive and info for organizers](https://chimi.pro/charlas#organizadores).
@@ -69,6 +69,20 @@ Computer Engineering at Universidad Carlos III de Madrid, with an Erasmus year a
 What I'm working on. Cards marked “private repo” have no public code; they link to the live product when there is one.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-android-factory.jpg" alt="Android Factory pipeline: eleven agent phases from intake to merge gate, each with its model, and the numbers of the factory">
+      <h3>Android Factory</h3>
+      From a ticket to a reviewed pull request with no human in the loop until the merge gate asks for one. Each phase (PRD, tech design, red tests, build, four validators, judge) is a short-lived Claude Code agent with its own model and tools; a Python state machine decides what runs next. Hooks and the build enforce the rules, not prompts. It has already merged 149 pull requests into three Android apps.<br>
+      <sub>Python · SQLite · Claude Code CLI · Linear · GitHub · Kotlin + Compose harness · private repo</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/project-factory-office.jpg" alt="Factory Office: a pixel-art office where every factory agent has a desk, with speech bubbles showing the tool each one is using and a side panel with tickets and log">
+      <h3>Factory Office</h3>
+      How I watch my agents work. A pixel-art office where every agent of the factory has a desk: it sits down when the pipeline hands it a ticket, its bubble shows the tool it is using right now, it walks the ticket to the next desk, and it goes for coffee when there's nothing to do. A red beacon means the factory is waiting on me. Read-only, it never controls anything.<br>
+      <sub>Python stdlib server · one self-contained HTML page · every sprite drawn in code · also inside Hey Nico! · private repo</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/project-sukaro.jpg" alt="Three Sukaro Android screens rendered with sample data: current glucose with a daily chart, insulin reports and time in range">
@@ -127,6 +141,33 @@ What I'm working on. Cards marked “private repo” have no public code; they l
   </tr>
 </table>
 
+### Built by the factory
+
+Android apps where my job is the brief and the review; the factory writes the PRD, the design, the tests and the code. They reach my phone through my own F-Droid repository.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/project-simple-minesweeper.jpg" alt="Three Simple Minesweeper screens: a Classic game in progress, a hint pointing at a safe cell, and a won board">
+      <h4>Simple Minesweeper</h4>
+      The minesweeper you never have to guess: every board can be solved by logic alone, and when you're stuck it shows you the deduction you missed. No ads.<br>
+      <sub>Kotlin · Compose · 35 factory PRs · private repo</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/project-simple-circuit.jpg" alt="Three Simple Circuit screens: a level in progress, a hint explaining why a piece can only turn one way, and a fully lit circuit">
+      <h4>Simple Circuit</h4>
+      A circuit puzzle where every board has exactly one answer. Hints explain why a piece can only go one way, and difficulty is the kind of reasoning a board needs, not a level number.<br>
+      <sub>Kotlin · Compose · 74 factory PRs · private repo</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/project-hey-nico.jpg" alt="Three Hey Nico! screens: message history, a message with formatted text, and the factory office inside the app">
+      <h4>Hey Nico!</h4>
+      Push notifications from my laptop to my phone: one <code>hey</code> command, a history of messages, urgent ones that ring through Do Not Disturb, and the factory office one tap away.<br>
+      <sub>Kotlin · Compose · Firebase Cloud Messaging · 40 factory PRs · private repo</sub>
+    </td>
+  </tr>
+</table>
+
 ## How I build with AI
 
 I treat AI agents as part of the team, so they get what any teammate gets: a spec, roles, conventions, a definition of done and someone who reviews the result. These are the pieces, all in daily use.
@@ -134,6 +175,8 @@ I treat AI agents as part of the team, so they get what any teammate gets: a spe
 | Piece | What it does | Where it lives |
 |---|---|---|
 | **cv-harness** | My multi-agent harness, installed into every repo. Lead, Researcher, Developer and Validator roles, a handoff protocol between sessions, a validator gate before merging, an environment doctor and shared agent skills. | private repo, used by all `cv-*` projects |
+| **Android Factory** | A local pipeline that turns a Linear ticket into a merged pull request: one Claude Code agent per phase (haiku for intake, opus for PRDs, design, judging and the merge gate, sonnet for the rest), a deterministic Python orchestrator, `PreToolUse` hooks and a single green build command as the walls, and a risk score that decides whether a human has to look. 149 PRs merged so far across Simple Minesweeper, Simple Circuit and Hey Nico!. | private repo |
+| **Factory Office** | The factory as a pixel-art office, live: who is working on which ticket, the tool each agent is using right now, handoffs between desks, cost per ticket, and a beacon when something waits on me. Also on my phone, inside Hey Nico!. | private repo |
 | **A 100% agent-built app** | Sukaro (Android app, web dashboard and Cloud Functions) was written entirely by agents (Claude Code, Cursor and Antigravity) inside a harness I designed for it: ten architecture guides the agents must follow (golden rules, MVI contracts, modularization, data and domain layers, DI, navigation, testing), runbooks for deploying functions, syncing data, reading logs and shipping to Google Play, and OpenSpec skills for every change. My job is the spec, the architecture and the review. | Sukaro |
 | **Spec first, then code** | Every change starts as an [OpenSpec](https://github.com/Fission-AI/OpenSpec) proposal (proposal, design, specs, tasks). Agents implement the tasks; the change is archived when it ships. | Sukaro, Chimi Life, design system, shared packages |
 | **PRD → plan → agent** | Hey You! was built by a coding agent working milestone by milestone from a product spec and a technical plan, with tests for every reducer and an honest QA report at the end. All 20 commits of the build were co-authored with Claude Code. | [Hey You!](https://github.com/npatarino/hey-you) |
@@ -141,11 +184,11 @@ I treat AI agents as part of the team, so they get what any teammate gets: a spe
 | **One rulebook, every IDE** | A single `AGENTS.md` synced to Claude Code, Cursor, Windsurf and Copilot, with personas (writer, reader, auditor) and specs for the vault's conventions. | Chimi Life |
 | **AI inside the product** | reCall4Papers reviews talk proposals with the Claude API. robonico is my personal agent: local LLMs with Ollama, speech-to-text, Gmail triage and a synthetic voice. | [reCall4Papers](https://recall.chimi.pro), robonico |
 
-In numbers, counting only commits that carry an agent co-author tag (not every agent adds one, so this undercounts): 188 of the 245 commits in cv-talks, 83 of 109 in Chimi Life and 184 of 400 in the monorepo the Chimi sites grew out of.
+In numbers, counting only commits that carry an agent co-author tag (not every agent adds one, so this undercounts): 205 of the 266 commits in cv-talks, 143 of 171 in Chimi Life and 184 of 400 in the monorepo the Chimi sites grew out of.
 
 ## Tools I run
 
-Small products I build and keep running. The web tools share the design system and are free to use. robonico and PipeWatcher are side projects with no public release yet. All of the code lives in private repos.
+Small products I build and keep running. The web tools share the design system and are free to use. robonico, PipeWatcher and the digital wardrobe are side projects with no public release yet. All of the code lives in private repos.
 
 <table>
   <tr>
@@ -208,6 +251,16 @@ Small products I build and keep running. The web tools share the design system a
       <sub>Kotlin · Jetpack Compose · Hilt · CircleCI API v2 · private repo</sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/project-digital-wardrobe.jpg" alt="Digital wardrobe web prototype: an outfit on a body next to colour formulas, and the list of garments as flat icons">
+      <h4>Digital wardrobe</h4>
+      My wardrobe as data: a photo pipeline turns phone pictures of each garment into clean catalogue images, flat icons and tags, and a small app combines outfits within my colour palette.<br>
+      <sub>Python · TypeScript · Vite · Playwright · private repo</sub>
+    </td>
+    <td width="33%" valign="top"></td>
+    <td width="33%" valign="top"></td>
+  </tr>
 </table>
 
 ## Talks
@@ -257,7 +310,7 @@ In **[La Chimichurrería](https://www.chimichurreria.com/)**, my newsletter, and
 - **Mobile:** Android, iOS/Swift, Kotlin (MVI), Java, React Native, TypeScript.
 - **Engineering:** mobile architecture, modularization, testing, CI/CD, release trains, feature flags and OTA updates.
 - **Leadership:** design docs, RFCs and ADRs, system design, feedback, mentoring, senior/staff interview panels.
-- **AI:** coding agents (Claude Code, Cursor), spec-driven development with OpenSpec, multi-agent harnesses and agent skills, Claude API, local LLMs with Ollama, RAG.
+- **AI:** coding agents (Claude Code, Cursor), spec-driven development with OpenSpec, multi-agent harnesses and agent skills, autonomous agent pipelines from ticket to PR, Claude API, local LLMs with Ollama, RAG.
 - **Quality and data:** accessibility (Axe), app metrics, crash-free rate, Sentry and Datadog.
 - **Languages:** native Spanish, professional English.
 
