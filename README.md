@@ -73,7 +73,7 @@ What I'm working on. Cards marked “private repo” have no public code; they l
     <td width="50%" valign="top">
       <img src="assets/project-android-factory.jpg" alt="Android Factory pipeline: eleven agent phases from intake to merge gate, each with its model, and the numbers of the factory">
       <h3>Android Factory</h3>
-      From a ticket to a reviewed pull request with no human in the loop until the merge gate asks for one. Each phase (PRD, tech design, red tests, build, four validators, judge) is a short-lived Claude Code agent with its own model and tools; a Python state machine decides what runs next. Hooks and the build enforce the rules, not prompts. It has already merged 149 pull requests into three Android apps.<br>
+      From a ticket to a reviewed pull request with no human in the loop until the merge gate asks for one. Each phase (PRD, tech design, red tests, build, four validators, judge) is a short-lived Claude Code agent with its own model and tools; a Python state machine decides what runs next. Hooks and the build enforce the rules, not prompts. It has already merged 373 pull requests into three Android apps, and any ticket can be handed out to another local AI tool and come back for a review-only round.<br>
       <sub>Python · SQLite · Claude Code CLI · Linear · GitHub · Kotlin + Compose harness · private repo</sub>
     </td>
     <td width="50%" valign="top">
@@ -130,13 +130,27 @@ What I'm working on. Cards marked “private repo” have no public code; they l
       <a href="https://brand.chimi.pro"><img src="assets/project-brand.jpg" alt="Cover of the Chimichurri Code brand book"></a>
       <h3><a href="https://brand.chimi.pro">Chimichurri / Brand</a></h3>
       A living brand book: mission, voice, logo, color, type, social templates and print material. Every piece has to be defensible before it ships.<br>
-      <sub>Astro · built on the design system</sub>
+      <sub>Astro · built on the design system · Storybook specimens and a Compose catalogue of the design system</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://techconf.es"><img src="assets/project-techconf.jpg" alt="TechConf: list of upcoming tech conferences in Spain"></a>
       <h3><a href="https://github.com/npatarino/tech-conferences-spain">TechConf</a></h3>
       Software conferences in Spain, curated by the community: 171 events and 364 editions, with calendar, map and insights.<br>
       <sub>Astro · Markdown + YAML · <a href="https://techconf.es">techconf.es</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-chiminea.jpg" alt="Chiminea with sample data: summary of followers and interactions per network, best posts of the month, and the same summary on a phone">
+      <h3>Chiminea</h3>
+      My own Metricool: one place for the followers, posts and interactions of my Instagram, X, TikTok, LinkedIn and YouTube accounts, collected every day through the official APIs (and a headless browser where there's none). It also carries the agent skills I use to write posts, reels and carousels.<br>
+      <sub>TypeScript · Hono · Preact · Postgres · Playwright · built on the design system · runs on my home server · private repo</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/project-digital-wardrobe.jpg" alt="Digital wardrobe web prototype: an outfit on a body next to colour formulas, and the list of garments as flat icons">
+      <h3>Digital wardrobe</h3>
+      My wardrobe as data: a photo pipeline turns phone pictures of each garment into clean catalogue images, flat icons and tags, and a small app combines outfits within my colour palette.<br>
+      <sub>Python · TypeScript · Vite · Playwright · private repo</sub>
     </td>
   </tr>
 </table>
@@ -151,19 +165,19 @@ Android apps where my job is the brief and the review; the factory writes the PR
       <img src="assets/project-simple-minesweeper.jpg" alt="Three Simple Minesweeper screens: a Classic game in progress, a hint pointing at a safe cell, and a won board">
       <h4>Simple Minesweeper</h4>
       The minesweeper you never have to guess: every board can be solved by logic alone, and when you're stuck it shows you the deduction you missed. No ads.<br>
-      <sub>Kotlin · Compose · 35 factory PRs · private repo</sub>
+      <sub>Kotlin · Compose · 66 factory PRs · private repo</sub>
     </td>
     <td width="33%" valign="top">
       <img src="assets/project-simple-circuit.jpg" alt="Three Simple Circuit screens: a level in progress, a hint explaining why a piece can only turn one way, and a fully lit circuit">
       <h4>Simple Circuit</h4>
       A circuit puzzle where every board has exactly one answer. Hints explain why a piece can only go one way, and difficulty is the kind of reasoning a board needs, not a level number.<br>
-      <sub>Kotlin · Compose · 74 factory PRs · private repo</sub>
+      <sub>Kotlin · Compose · 237 factory PRs · offline level playtest · private repo</sub>
     </td>
     <td width="33%" valign="top">
       <img src="assets/project-hey-nico.jpg" alt="Three Hey Nico! screens: message history, a message with formatted text, and the factory office inside the app">
       <h4>Hey Nico!</h4>
       Push notifications from my laptop to my phone: one <code>hey</code> command, a history of messages, urgent ones that ring through Do Not Disturb, and the factory office one tap away.<br>
-      <sub>Kotlin · Compose · Firebase Cloud Messaging · 40 factory PRs · private repo</sub>
+      <sub>Kotlin · Compose · Firebase Cloud Messaging · 70 factory PRs · private repo</sub>
     </td>
   </tr>
 </table>
@@ -175,7 +189,7 @@ I treat AI agents as part of the team, so they get what any teammate gets: a spe
 | Piece | What it does | Where it lives |
 |---|---|---|
 | **cv-harness** | My multi-agent harness, installed into every repo. Lead, Researcher, Developer and Validator roles, a handoff protocol between sessions, a validator gate before merging, an environment doctor and shared agent skills. | private repo, used by all `cv-*` projects |
-| **Android Factory** | A local pipeline that turns a Linear ticket into a merged pull request: one Claude Code agent per phase (haiku for intake, opus for PRDs, design, judging and the merge gate, sonnet for the rest), a deterministic Python orchestrator, `PreToolUse` hooks and a single green build command as the walls, and a risk score that decides whether a human has to look. 149 PRs merged so far across Simple Minesweeper, Simple Circuit and Hey Nico!. | private repo |
+| **Android Factory** | A local pipeline that turns a Linear ticket into a merged pull request: one Claude Code agent per phase (haiku for intake, opus for PRDs, design, judging and the merge gate, sonnet for the rest), a deterministic Python orchestrator, `PreToolUse` hooks and a single green build command as the walls, and a risk score that decides whether a human has to look. 373 PRs merged so far across Simple Minesweeper, Simple Circuit and Hey Nico!. When a ticket needs a different tool, it can be exported to any local AI agent and come back for a review-only round. | private repo |
 | **Factory Office** | The factory as a pixel-art office, live: who is working on which ticket, the tool each agent is using right now, handoffs between desks, cost per ticket, and a beacon when something waits on me. Also on my phone, inside Hey Nico!. | private repo |
 | **A 100% agent-built app** | Sukaro (Android app, web dashboard and Cloud Functions) was written entirely by agents (Claude Code, Cursor and Antigravity) inside a harness I designed for it: ten architecture guides the agents must follow (golden rules, MVI contracts, modularization, data and domain layers, DI, navigation, testing), runbooks for deploying functions, syncing data, reading logs and shipping to Google Play, and OpenSpec skills for every change. My job is the spec, the architecture and the review. | Sukaro |
 | **Spec first, then code** | Every change starts as an [OpenSpec](https://github.com/Fission-AI/OpenSpec) proposal (proposal, design, specs, tasks). Agents implement the tasks; the change is archived when it ships. | Sukaro, Chimi Life, design system, shared packages |
@@ -188,7 +202,7 @@ In numbers, counting only commits that carry an agent co-author tag (not every a
 
 ## Tools I run
 
-Small products I build and keep running. The web tools share the design system and are free to use. robonico, PipeWatcher and the digital wardrobe are side projects with no public release yet. All of the code lives in private repos.
+Small products I build and keep running. The web tools share the design system and are free to use. robonico and PipeWatcher are side projects with no public release yet. All of the code lives in private repos.
 
 <table>
   <tr>
@@ -250,16 +264,6 @@ Small products I build and keep running. The web tools share the design system a
       An Android app to watch CircleCI pipelines from your phone: status, workflows, jobs and step logs, for several projects.<br>
       <sub>Kotlin · Jetpack Compose · Hilt · CircleCI API v2 · private repo</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="assets/project-digital-wardrobe.jpg" alt="Digital wardrobe web prototype: an outfit on a body next to colour formulas, and the list of garments as flat icons">
-      <h4>Digital wardrobe</h4>
-      My wardrobe as data: a photo pipeline turns phone pictures of each garment into clean catalogue images, flat icons and tags, and a small app combines outfits within my colour palette.<br>
-      <sub>Python · TypeScript · Vite · Playwright · private repo</sub>
-    </td>
-    <td width="33%" valign="top"></td>
-    <td width="33%" valign="top"></td>
   </tr>
 </table>
 
